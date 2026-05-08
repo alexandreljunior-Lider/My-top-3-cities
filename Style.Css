@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+background: #1d2026;
+
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+section {
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+img {
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+a {
+    display: inline-block;
+    margin-top: 10px;
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
